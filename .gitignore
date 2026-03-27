@@ -1,0 +1,36 @@
+# Node modules (if you ever use npm later)
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# System files
+*.tmp
+*.cache
+
+# Build / dist (future use)
+dist/
+build/
+
+# Local storage backups (if any exported manually)
+*.json
+*.csv
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Windows system files
+ehthumbs.db
+Desktop.ini
